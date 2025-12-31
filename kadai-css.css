@@ -1,0 +1,34 @@
+header {
+    width: 1000px;
+    background-color: #ffcccc;
+}
+
+header p {
+    margin: 0;
+}
+
+
+#wrapper {
+    width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0px;
+    padding: 0px;
+}
+
+#main {
+    width: 700px;
+    margin: 0 auto;
+    background-color: #ccffcc;
+}
+
+#menu {
+    width: 300px;
+    margin: 0 auto;
+    background-color: #ccccff;
+}
+
+footer {
+    width: 1000px;
+    background-color: #ffccff;
+}
